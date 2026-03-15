@@ -23,7 +23,7 @@ export default function Home() {
           </Link>
 
           <a
-            href="http://localhost:9000/portal.php"
+            href="https://auramarket-auth.onrender.com/portal.php"
             className="text-gray-700 hover:text-blue-600"
           >
             Admin Portal
@@ -153,7 +153,7 @@ export default function Home() {
             </Link>
 
             <a
-              href="http://localhost:9000/portal.php"
+              href="https://auramarket-auth.onrender.com/portal.php"
               className="bg-gray-100 p-6 rounded-lg hover:shadow"
             >
               ⚙ Admin Portal

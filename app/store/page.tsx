@@ -11,7 +11,7 @@ export default function StorePage() {
   useEffect(() => {
 
     const fetchProducts = () => {
-      fetch("http://localhost:8080/api/products")
+      fetch("https://auramarket-api.onrender.com/api/products")
         .then(res => res.json())
         .then(data => setProducts(data));
     };
@@ -90,7 +90,7 @@ export default function StorePage() {
             </h2>
 
             <QRCodeCanvas
-              value={`http://localhost:3000/scan/${selectedProduct.productId}`}
+              value={`https://auramarket-frontend.vercel.app/scan/${selectedProduct.productId}`}
               size={220}
             />
 

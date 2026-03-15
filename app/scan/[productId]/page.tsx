@@ -12,7 +12,7 @@ export default function ScanPage() {
 
   useEffect(()=>{
 
-    fetch(`http://localhost:8080/api/products/${productId}`)
+    fetch(`https://auramarket-api.onrender.com/api/products/${productId}`)
     .then(res=>res.json())
     .then(data=>setProduct(data))
 

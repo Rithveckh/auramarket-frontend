@@ -33,15 +33,15 @@ export default function ProductPage() {
     if (!productId) return;
 
     const fetchProduct = () => {
-      fetch(`http://localhost:8080/api/products/${productId}`)
+      fetch(`https://auramarket-api.onrender.com/api/products/${productId}`)
         .then(res => res.json())
         .then(data => setProduct(data));
 
-      fetch(`http://localhost:8080/api/carbon/${productId}`)
+      fetch(`https://auramarket-api.onrender.com/api/carbon/${productId}`)
         .then(res => res.json())
         .then(data => setCarbonRoutes(data));
 
-      fetch(`http://localhost:8080/api/passport/${productId}`)
+      fetch(`https://auramarket-api.onrender.com/api/passport/${productId}`)
         .then(async res => {
 
           if (!res.ok) return null;
@@ -63,13 +63,13 @@ export default function ProductPage() {
 
     fetchProduct();
 
-    fetch(`http://localhost:8080/api/supplychain/${productId}`)
+    fetch(`https://auramarket-api.onrender.com/api/supplychain/${productId}`)
       .then(res => res.json())
       .then(data => setJourney(data));
 
 
     if (!scanLogged) {
-      fetch("http://localhost:8080/api/scan", {
+      fetch("https://auramarket-api.onrender.com/api/scan", {
         method: "POST",
         headers: {
           "Content-Type": "application/json"
@@ -90,7 +90,7 @@ export default function ProductPage() {
     const interval = setInterval(() => {
       fetchProduct();
 
-      fetch(`http://localhost:8080/api/scan/${productId}`)
+      fetch(`https://auramarket-api.onrender.com/api/scan/${productId}`)
         .then(res => res.json())
         .then(data => setScans(data));
 
