@@ -54,7 +54,7 @@ export default function SupplyChainGlobe({ journey }: any) {
 
     }
 
-    const globe = Globe()(globeRef.current)
+    const globe =  new Globe(globeRef.current)
 
       .width(globeRef.current.clientWidth)
       .height(500)
